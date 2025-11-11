@@ -43,3 +43,30 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Environment variables
+.env
+.env.*
+!env.example
+
+# Android
+/android/key.properties
+/android/app/google-services.json
+/android/app/google-services.json
+
+# iOS
+/ios/Runner/GoogleService-Info.plist
+
+# Keystores
+*.keystore
+*.jks
+
+# OS generated files
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Firebase
+**/firebase-debug.log
+**/firebase-export.json
