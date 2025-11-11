@@ -102,5 +102,5 @@ Sistema encuentra:
 
 "Realidad aumentada educativa" (69% similitud) ✅
 
-"Energías renovables" (47% similitud) ❌ (filtrado)
+"Energías renovables" (47% similitud) ❌ (filtrado).
 

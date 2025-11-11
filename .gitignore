@@ -70,3 +70,4 @@ coverage/
 # Firebase
 **/firebase-debug.log
 **/firebase-export.json.env
+.env
